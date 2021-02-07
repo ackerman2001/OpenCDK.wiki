@@ -4,3 +4,8 @@ Please follow these guidelines when writing code for this project. These regulat
 * Variable naming
     * Global variables: g_*
     * Local variables: l_*
+* Please put curly-brackets on the next line.
+* There must be no compiler warnings at all.
+* Try to comment everything you do to the code.
+* Parameter names must be as short as possible.
+* Use `//` to comment instead of `/**/`.
