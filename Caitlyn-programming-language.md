@@ -1,1 +1,1 @@
-Caitlyn programming language
+Caitlyn programming language is a general-purpose computer programming language. Caitlyn was developed in 2021 to make programming easier when interacting with graphics because Caitlyn comes with a number of useful standard libraries.
