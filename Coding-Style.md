@@ -2,5 +2,5 @@ Please follow these guidelines when writing code for this project. These regulat
 
 ## General rules
 * Variable naming
- * Global variables: g_*
- * Local variables: l_*
+    * Global variables: g_*
+    * Local variables: l_*
