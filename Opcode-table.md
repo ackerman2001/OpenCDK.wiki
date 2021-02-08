@@ -1,4 +1,5 @@
 N: 4-bits Constant.
+Data is stored in little-endian format
 | Opcode | Explanation                                                                                                           |
 | ------ | --------------------------------------------------------------------------------------------------------------------- |
 | 0xNN00 | Memory[Register[N]] = next 1 byte; skip N bytes; |
@@ -14,3 +15,4 @@ N: 4-bits Constant.
 | 0xNN0A | Register[A] *= Register[N]; |
 | 0xNN0B | Register[A] /= Register[N]; |
 | 0xNN0C | Register[A] ^= Register[N]; |
+| 0xN00D | Jump to location Memory[Register[N]];
