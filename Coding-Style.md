@@ -3,7 +3,7 @@ Please follow these guidelines when writing code for this project. These regulat
 ## General rules
 * Variable naming
     * Global variables: g_*
-    * Local variables: l_*
+    * Static variables: s_*
 * Please put curly-brackets on the next line.
 * There must be no compiler warnings at all.
 * Try to comment everything you do to the code.
