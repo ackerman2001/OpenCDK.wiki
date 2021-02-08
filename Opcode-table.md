@@ -12,7 +12,7 @@ Data is stored in little-endian format
 | 0xNN07 | Register[N] = Memory[Register[N]]; |
 | 0xNN08 | Register[N] += Register[N]; |
 | 0xNN09 | Register[N] -= Register[N]; |
-| 0xNN0A | Register[A] *= Register[N]; |
-| 0xNN0B | Register[A] /= Register[N]; |
-| 0xNN0C | Register[A] ^= Register[N]; |
+| 0xNN0A | Register[N] *= Register[N]; |
+| 0xNN0B | Register[N] /= Register[N]; |
+| 0xNN0C | Register[N] ^= Register[N]; |
 | 0xN00D | Jump to location Memory[Register[N]]; |
