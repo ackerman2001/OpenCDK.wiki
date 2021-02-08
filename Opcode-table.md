@@ -16,4 +16,4 @@ Data is stored in little-endian format
 | 0xNN0B | Register[N] /= Register[N]; |
 | 0xNN0C | Register[N] ^= Register[N]; |
 | 0xN00D | Jump to location Memory[Register[N]]; |
-| 0xNNFF | Print(Memory[Register[N]], N(size in byte) |
+| 0xNNFF | Print(Memory[Register[N]], N(size in byte)) with new line |
