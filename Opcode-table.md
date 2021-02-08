@@ -6,7 +6,7 @@ N: 4-bits Constant.
 | 0xNN02 | Memory[Register[N]] = next 4 bytes; skip N bytes; |
 | 0xNN03 | Memory[Register[N]] = next 8 bytes; skip N bytes; |
 | 0xN004 | Register[N] += 1; |
-| 0xNN05 | Register[N] -= 1; |
+| 0xN005 | Register[N] -= 1; |
 | 0xNN06 | Register[N] = Register[N]; |
 | 0xNN07 | Register[N] = Memory[Register[N]]; |
 | 0xNN08 | Register[N] += Register[N]; |
