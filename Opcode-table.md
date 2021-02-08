@@ -7,3 +7,4 @@ N: Constant.
 | 0xN003 | Memory[Register[A]] = next 8 bytes; skip N bytes; |
 | 0x0004 | Register[A] += 1 |
 | 0x0005 | Register[B] += 1 |
+| 0x0006 | Register[C] += 1 |
