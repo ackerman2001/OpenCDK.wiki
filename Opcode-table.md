@@ -1,5 +1,5 @@
 Data is stored in little-endian format
-| Opcode | Explanation                                      | Takes byte |
+| Opcode | Explanation                                      | Byte length |
 | ------ | ------------------------------------------------ | ---------- |
 | 0x00 | mov R[A], b8b7b6b5b4b3b2b1 | 9 |
 | 0x01 | mov R[B], b8b7b6b5b4b3b2b1 | 9 |
