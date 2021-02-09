@@ -3,4 +3,4 @@ CVM supports 64-bit so it can be implemented up to 16 exabytes of memory. It can
 ## Registers
 CVM has 16 64-bit registers named R[0] to R[F].
 ## The stack
-The stack size is 1 megabytes. The lowermost 1 megabytes of memory are reserved for the call stack.
+The stack size is 1 megabytes. The stack is separated from memory.
