@@ -16,7 +16,7 @@ Data is stored in little-endian format
 | 0x0C | inc R[A] | 1 |
 | 0x0D | inc R[b1] | 2 |
 | 0x0E | dec R[A] | 1 |
-| 0x0F | dec R[b1] | 1 |
+| 0x0F | dec R[b1] | 2 |
 | 0x10 | | |
 | 0x11 | | |
 | 0xFC | Create a window (width, height) = (b4b3b2b1, b8b7b6b5) with title from address R[A] in the memory(terminated by 0-byte) | 9 |
