@@ -18,7 +18,7 @@ Data is stored in little-endian format
 | 0x0E | dec R[A] | 1 |
 | 0x0F | dec R[b1] | 2 |
 | 0x10 | add R[A], R[b1] | 2 |
-| 0x11 | | |
+| 0x11 | add R[A], b8b7b6b5b4b3b2b1 | 9 |
 | 0xFC | Create a window (width, height) = (b4b3b2b1, b8b7b6b5) with title from address R[A] in the memory(terminated by 0-byte) | 9 |
 | 0xFD | scan string from keyboard and put it into memory at address R[A] | 1 |
 | 0xFE | print string from address R[A] in the memory. It's terminated by 0-byte | 1 |
