@@ -22,7 +22,7 @@ Data is stored in little-endian format
 | 0x12 | call b8b7b6b5b4b3b2b1 | 9 |
 | 0x13 | call R[A] | 1 |
 | 0x14 | ret | 1 |
-| 0x15 | mul R[A] | R[b1] | 2 |
+| 0x15 | mul R[A], R[b1] | 2 |
 | 0x16 | skip next instruction if R[b1] == R[b2] | 3 |
 | 0x17 | skip next instruction if R[b1] != R[b2] | 3 |
 | 0xFB | print decimal from address R[A] | 1 |
