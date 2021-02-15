@@ -25,6 +25,8 @@ Data is stored in little-endian format
 | 0x15 | mul R[A], R[b1] | 2 |
 | 0x16 | skip next instruction if R[b1] == R[b2] | 3 |
 | 0x17 | skip next instruction if R[b1] != R[b2] | 3 |
+| 0x18 | mov R[A], memory[R[B]] | 1 |
+| 0xFA | scan decimal from keyboard and put it into memory at address R[A] | 1 |
 | 0xFB | print decimal b8b7b6b5b4b3b2b1 | 9 |
 | 0xFC | Create a window (width, height) = (b4b3b2b1, b8b7b6b5) with title from address R[A] in the memory(terminated by 0-byte) | 9 |
 | 0xFD | scan string from keyboard and put it into memory at address R[A] | 1 |
