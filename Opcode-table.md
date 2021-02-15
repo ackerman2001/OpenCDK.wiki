@@ -13,8 +13,9 @@ Data is stored in little-endian format
 | 0x09 | mov memory[R[D]], b8b7b6b5b4b3b2b1 | 9 |
 | 0x0A | mov memory[R[E]], b8b7b6b5b4b3b2b1 | 9 |
 | 0x0B | mov memory[R[F]], b8b7b6b5b4b3b2b1 | 9 |
-| 0x0C | push b1b2b3b4b5b6b7b8 | 9 |
-| 0x0D | pop R[A] | 1 |
+| 0x0C | call b1b2b3b4b5b6b7b8 | 9 |
+| 0x0D | call R[A] | 1 |
+| 0x0E | ret | 1 |
 | 0x0C | inc R[A] | 1 |
 | 0x0D | inc R[b1] | 2 |
 | 0x0E | dec R[A] | 1 |
