@@ -29,6 +29,7 @@ Data is stored in little-endian format
 | 0x19 | mov R[b1], R[b2] | 3 |
 | 0x20 | mov memory[R[A]], R[b1] | 2 |
 | 0x21 | mov memory[R[b1]], R[b2] | 3 |
+| 0x22 | jmp b8b7b6b5b4b3b2b1 | 9 |
 | 0xFA | scan decimal from keyboard and put it in R[b1] | 1 |
 | 0xFB | print decimal at memory address R[b1] | 2 |
 | 0xFC | Create a window (width, height) = (b4b3b2b1, b8b7b6b5) with title from address R[A] in the memory(terminated by 0-byte) | 9 |
